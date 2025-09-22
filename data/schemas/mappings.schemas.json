@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Mapping",
+  "type": "object",
+  "required": ["key","scenes","moods","preferred_genres","candidate_track_ids"],
+  "properties": {
+    "key": {"type":"string"},
+    "scenes": {"type":"array","items":{"type":"string"}},
+    "moods": {"type":"array","items":{"type":"string"}},
+    "preferred_genres": {"type":"array","items":{"type":"string"}},
+    "candidate_track_ids": {"type":"array","items":{"type":"string"}}
+  }
+}

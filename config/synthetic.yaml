@@ -1,0 +1,48 @@
+# Synthetic dataset configuration (multilingual-ready)
+
+sizes:
+  images: 1000     # number of synthetic image records to generate
+  tracks: 1200     # number of synthetic tracks to generate
+  mappings: 60     # number of routing/mapping records to generate
+  users: 50        # optional placeholder; not used by the generator yet
+
+random_seed: 123   # for reproducibility
+
+# Primary language sampling weights for image captions.
+# The generator will pick a primary_language using these weights,
+# then add 1–3 additional languages per record (randomly).
+language_distribution:
+  en: 0.40
+  ml: 0.25
+  hi: 0.15
+  ta: 0.08
+  te: 0.05
+  kn: 0.04
+  bn: 0.03
+
+# Legacy compatibility:
+# If you still have old configs using:
+# lang_distribution:
+#   en: 0.6
+#   ml: 0.4
+# the script will accept it as a fallback, but prefer the field above.
+
+locales:
+  enable_malayalam: true  # kept for compatibility; not required by the generator
+
+quality:
+  caption_variants_per_image: 1
+  min_people_count: 0
+  max_people_count: 8
+
+music:
+  # Languages that tracks can be generated in (must be a subset of supported langs in your system)
+  languages: ["ml", "en", "hi", "ta", "te", "kn", "bn"]
+
+  # Genre/mood/context pools used to synthesize realistic music metadata
+  genre_pool: ["pop","electronic","dance","lofi","indie","classical","devotional","ambient","hip-hop","rock","acoustic","R&B","fusion"]
+  mood_pool: ["happy","energetic","party","romantic","peaceful","nostalgic","melancholic","motivational","festive","spiritual","serene","chill","uplifting"]
+  context_pool: ["festival","wedding","church","temple","beach","road trip","study","gym","city night","home","nature","party","sunset","rain"]
+
+export:
+  out_dir: "data"  # base directory where files will be written

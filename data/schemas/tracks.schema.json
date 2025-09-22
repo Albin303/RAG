@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Track",
+  "type": "object",
+  "required": ["track_id","title","artists","language","genres","moods","energy","valence","danceability","tempo","contexts","popularity"],
+  "properties": {
+    "track_id": {"type":"string"},
+    "title": {"type":"string"},
+    "artists": {"type":"array","items":{"type":"string"}},
+    "language": {"type":"string"},
+    "genres": {"type":"array","items":{"type":"string"}},
+    "moods": {"type":"array","items":{"type":"string"}},
+    "energy": {"type":"number"},
+    "valence": {"type":"number"},
+    "danceability": {"type":"number"},
+    "tempo": {"type":"number"},
+    "acousticness": {"type":"number"},
+    "instrumentalness": {"type":"number"},
+    "contexts": {"type":"array","items":{"type":"string"}},
+    "era": {"type":"string"},
+    "popularity": {"type":"number"},
+    "spotify_id": {"type":"string"},
+    "youtube_id": {"type":"string"},
+    "audio_preview_url": {"type":"string"}
+  }
+}

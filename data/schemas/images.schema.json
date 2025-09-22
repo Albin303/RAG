@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ImageMetadata",
+  "type": "object",
+  "required": [
+    "image_id",
+    "image_path",
+    "scene",
+    "mood_labels",
+    "tags",
+    "people_count",
+    "time_of_day",
+    "color_palette",
+    "captions",
+    "primary_language",
+    "languages_available"
+  ],
+  "properties": {
+    "image_id": { "type": "string" },
+    "image_path": { "type": "string" },
+    "scene": { "type": "string" },
+    "mood_labels": { "type": "array", "items": { "type": "string" } },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "people_count": { "type": "integer", "minimum": 0 },
+    "time_of_day": { "type": "string" },
+    "color_palette": { "type": "string" },
+    "ocr_text": { "type": "string" },
+    "captions": {
+      "type": "object",
+      "additionalProperties": { "type": "string" },
+      "description": "Map of language code -> caption text"
+    },
+    "primary_language": { "type": "string" },
+    "languages_available": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "raw_caption_en": { "type": "string" },
+    "raw_caption_ml": { "type": "string" }
+  }
+}
