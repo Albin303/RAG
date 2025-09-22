@@ -16,7 +16,7 @@ env/
 # VS Code settings
 .vscode/
 
-# Data artifacts (optional, if you don't want to commit generated data)
+# Data artifacts (optional)
 *.sqlite3
 *.db
 *.log
@@ -34,4 +34,3 @@ Thumbs.db
 # Ignore test outputs
 *.out
 *.tmp
-requirements.txt
